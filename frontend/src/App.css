@@ -1,0 +1,148 @@
+/* ===== Global Reset ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: #f9fafb;
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Layout Utilities ===== */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.w-fit {
+  width: fit-content;
+}
+
+.h-fit {
+  height: fit-content;
+}
+
+/* ===== Border & Outline Utilities ===== */
+.outline-1 {
+  border: 1px solid #e5e7eb;
+  padding: 0.75rem;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.2s ease;
+}
+
+.outline-1:hover {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Layout Containers ===== */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+}
+
+/* ===== Component Wrappers ===== */
+.component-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 700px;
+}
+
+/* ===== Inputs ===== */
+.input-field {
+  border: 1px solid #d1d5db;
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  min-width: 280px;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+/* ===== Table Container ===== */
+.table-container {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 900px;
+  overflow-x: auto;
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th {
+  background-color: #f3f4f6;
+  padding: 0.75rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.table-container td {
+  padding: 0.75rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+/* ===== Delegation Form ===== */
+.delegation-form {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 600px;
+  transition: box-shadow 0.2s ease;
+}
+
+.delegation-form:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.07);
+}
+
+/* ===== Delegation Info ===== */
+.delegation-info {
+  padding: 0.75rem;
+  background-color: #f3f4f6;
+  border-radius: 6px;
+}
+
+.delegation-info p {
+  margin: 0.25rem 0;
+  color: #374151;
+  font-size: 0.95rem;
+}
+
+/* ===== Subtle Animations ===== */
+button,
+.input-field,
+.table-container,
+.delegation-form {
+  transition: all 0.25s ease-in-out;
+}
